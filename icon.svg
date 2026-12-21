@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+<defs>
+ <radialGradient id="bg" cx="50%" cy="35%" r="75%"><stop offset="0" stop-color="#4a101b"/><stop offset="1" stop-color="#09070b"/></radialGradient>
+ <linearGradient id="bone" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff1e8"/><stop offset=".55" stop-color="#b9a7a5"/><stop offset="1" stop-color="#66575d"/></linearGradient>
+ <linearGradient id="horn" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ff5264"/><stop offset="1" stop-color="#650b1c"/></linearGradient>
+ <filter id="glow"><feGaussianBlur stdDeviation="9"/></filter>
+</defs>
+<rect width="512" height="512" rx="112" fill="url(#bg)"/>
+<circle cx="256" cy="248" r="180" fill="#e11d48" opacity=".12" filter="url(#glow)"/>
+<path d="M168 176C113 151 82 91 91 48c49 24 93 66 113 119M344 176c55-25 86-85 77-128-49 24-93 66-113 119" fill="url(#horn)" stroke="#ff8791" stroke-width="8" stroke-linejoin="round"/>
+<path d="M256 104c-91 0-151 67-151 158 0 54 25 86 59 111v49c0 18 15 33 33 33h118c18 0 33-15 33-33v-49c34-25 59-57 59-111 0-91-60-158-151-158Z" fill="url(#bone)" stroke="#f8d7d2" stroke-width="9"/>
+<path d="M140 255 211 222l-18 83-53-16Zm232 0-71-33 18 83 53-16Z" fill="#17080e" stroke="#8f182b" stroke-width="7" stroke-linejoin="round"/>
+<path d="m222 317 34-23 34 23-34 34Z" fill="#2a0a12"/>
+<path d="M215 365h82v47h-82z" fill="#26151a"/>
+<path d="M224 365v47m22-47v47m22-47v47m22-47v47" stroke="#e8d8d2" stroke-width="9"/>
+<path d="M256 139v52m-20-26h40" stroke="#7d1727" stroke-width="9" stroke-linecap="round"/>
+<path d="M114 291 75 318l34 4m289-31 39 27-34 4" fill="none" stroke="#a51c32" stroke-width="12" stroke-linecap="round"/>
+</svg>

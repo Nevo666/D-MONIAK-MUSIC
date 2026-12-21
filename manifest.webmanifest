@@ -1,0 +1,16 @@
+{
+  "id": "./",
+  "name": "DÉMONIAK MUSIC",
+  "short_name": "DÉMONIAK",
+  "description": "Ton lecteur musical personnel, gothique et hors connexion.",
+  "lang": "fr-FR",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0b0811",
+  "theme_color": "#250810",
+  "icons": [
+    {"src": "./icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable"}
+  ]
+}
